@@ -358,6 +358,18 @@
       "-11|17"
     ]
   },
+  "check-br": {
+    "label": "check (corner modifier)",
+    "severity": "info",
+    "vectors": [
+      "16|2|2",
+      "16|4|4"
+    ],
+    "points": [
+      "-1|-1",
+      "2|-2"
+    ]
+  },
   "circle-gauge": {
     "label": "circle-gauge",
     "severity": "info",

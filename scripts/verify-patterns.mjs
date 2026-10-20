@@ -77,8 +77,7 @@ const EXPECT = {
   "modifier-angle-br.svg": "manifold:angle",
   "modifier-arrows-up-down.svg": "manifold:arrows-up-down",
   "modifier-change-switch.svg": "manifold:change-switch",
-  "modifier-check-br.svg":
-    "lucide:small check (consider increasing the size to 12x10)",
+  "modifier-check-br.svg": "manifold:check-br",
   "modifier-circle-gauge-br.svg": "manifold:circle-gauge",
   "modifier-clock-bl.svg": "manifold:clock",
   "modifier-cog-settings-bl.svg": "manifold:cog-settings-bl",

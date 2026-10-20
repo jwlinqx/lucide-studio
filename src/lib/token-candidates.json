@@ -163,5 +163,59 @@
     "nearestToken": "Data Viz Ramps/colors.grey.100",
     "deltaE": 4.07,
     "firstSeen": "2026-08-17"
+  },
+  {
+    "hex": "#2b773b",
+    "tentativeName": "bleuy-green-deep",
+    "why": "Bleuy mascot artwork colour with no in-system equivalent. Review-band colour registered 2026-10-20 with viz ramps excluded as fill sources (nearest overall was Data Viz Ramps/colors.praire.550 at 3.05).",
+    "uses": [
+      "Bleuy-asleep.svg",
+      "Bleuy-eyes-right.svg",
+      "Bleuy-sad.svg"
+    ],
+    "nearestToken": "LINQX/colors.green.525",
+    "deltaE": 5.49,
+    "firstSeen": "2026-08-17"
+  },
+  {
+    "hex": "#857f7b",
+    "tentativeName": "bleuy-warm-grey",
+    "why": "Bleuy mascot artwork colour with no in-system equivalent. Review-band colour registered 2026-10-20 with viz ramps excluded as fill sources (nearest overall was Data Viz Ramps/colors.grey.400 at 3.45).",
+    "uses": [
+      "Bleuy - Hat.svg",
+      "Bleuy Default.svg",
+      "Bleuy-asleep.svg",
+      "Bleuy-eyes-right.svg",
+      "Bleuy-sad.svg"
+    ],
+    "nearestToken": "XIQ/colors.neutral.475",
+    "deltaE": 4.6,
+    "firstSeen": "2026-08-17"
+  },
+  {
+    "hex": "#007ea6",
+    "tentativeName": "bleuy-cyan",
+    "why": "Bleuy mascot artwork colour just outside the drift band; registered 2026-10-20 rather than snapped. Snap candidate if the 1.59 shift to cyan.500 is acceptable in the artwork.",
+    "uses": [
+      "Bleuy - Hat.svg",
+      "Bleuy Default.svg",
+      "Bleuy-asleep.svg",
+      "Bleuy-eyes-right.svg",
+      "Bleuy-sad.svg"
+    ],
+    "nearestToken": "Base/colors.cyan.500",
+    "deltaE": 1.59,
+    "firstSeen": "2026-08-17"
+  },
+  {
+    "hex": "#231f20",
+    "tentativeName": "xiq-ink",
+    "why": "Near-black used by the XIQ logo artwork, not Bleuy. Review-band colour registered 2026-10-20 with viz ramps excluded as fill sources (nearest overall was Data Viz Ramps/colors.grey.750 at 3.06).",
+    "uses": [
+      "xiq-logo-light.svg"
+    ],
+    "nearestToken": "XIQ/colors.neutral.825",
+    "deltaE": 3.33,
+    "firstSeen": "2026-08-17"
   }
 ]
