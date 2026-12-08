@@ -1,0 +1,9 @@
+- [Memory write gate](global/write-rules/memory-write-gate.md) - imported by `CLAUDE.md`, ALWAYS APPLY before any memory write: don't-write tests, then route to wip/, local/, or global/
+- [Write rules: global](global/write-rules/write-rules-global.md) - READ before writing to global/ or MEMORY.md: git status first, hub before new file, feedback needs a real correction, one-line hook
+- [Write rules: wip and local](global/write-rules/write-rules-wip-local.md) - READ before writing to wip/ or local/: one file plus one hub line, concurrency guard, promotion, retiring
+- [WIP index](wip/WIP.md) - in-flux project state; the index loads at session start through `CLAUDE.local.md`, a wip file is read only when a task touches its topic
+- [Hard rules](global/hard-rules/hard-rules.md) - ALWAYS APPLY, read every session: no commits, change only the named property, git status before edit, `_to_delete/` protocol, disjoint subagents; routes to the two files below
+- [Expert problem-solving](global/hard-rules/expert-problem-solving.md) - imported by `CLAUDE.md`, ALWAYS APPLY when the user brings a problem: root cause, the solution that makes the fewest assumptions (Occam's razor), a way to grow, needs, then the full proposal
+- [Formatting rules](global/hard-rules/formatting-rules.md) - ALWAYS APPLY to everything written: Oxford comma, sparing em dashes, concise language, lists and headings
+- Manifold notes (the Manifold repo, checked out beside this one): design law, tokens, components, icons, and traps route from its `memory/MEMORY.md`; follow that routing before design-system work here, and read its `global/traps/traps-sandbox.md` when working over the Cowork mount
+- [Icon studio fork](global/icons/manifold-icon-studio-fork.md) - READ before working on the studio: fork facts, rulings, traps, and the pixel-art optimizer; the plan of record is `docs/fill-modes-plan.md`

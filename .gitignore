@@ -34,3 +34,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+### Staging folder for files waiting for deletion approval (see memory/global/hard-rules/hard-rules.md)
+_to_delete/
+
+### Working memory
+# memory/ holds the long-form notes that Claude sessions read.
+# memory/MEMORY.md (the hub) and memory/global/ can be committed. These stay on
+# one machine and are never committed: memory/wip/ (in-flux project state),
+# memory/local/ (local-only notes), and CLAUDE.local.md (the local entry
+# point that CLAUDE.md tells a session to create).
+/memory/wip/
+/memory/local/
+/CLAUDE.local.md
