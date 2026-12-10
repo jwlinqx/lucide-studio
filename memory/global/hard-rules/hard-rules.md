@@ -1,15 +1,16 @@
 ---
 name: hard-rules
-description: "Always-apply rules: never commit without permission, state-rule scope, git status, _to_delete/, subagents. Routes to the expert problem-solving and formatting rule files."
+description: "Always-apply rules: never commit without permission, state-rule scope, git status, _to_delete/, subagents. Routes to the expert problem-solving, consistency, and formatting rule files."
 metadata:
   node_type: memory
   type: feedback
-  modified: 2026-12-07
+  modified: 2026-12-08
 ---
 
 This folder holds the always-apply rules. Read the hub sections below every session, then open the sibling file whose trigger matches the work.
 
 - [[expert-problem-solving]]: when the user brings a problem (imported by `CLAUDE.md`, always loaded)
+- [[consistency]]: for every change (imported by `CLAUDE.md`, always loaded)
 - [[formatting-rules]]: for everything written
 
 ### Never commit without permission
